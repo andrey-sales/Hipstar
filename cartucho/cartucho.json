@@ -1,26 +1,56 @@
 {
-"configuracao" :
-{
-"vidaMaxima":5,
-"vidaInicial":3
-},
-  
-"mapa": [
-     {
-     "inimigo":0,
-     "velocidade":6
-     },
-     {
-     "inimigo":1,
-     "velocidade":8
-     },
-     {
-     "inimigo":1,
-     "velocidade":10
-     },
-     {
-     "inimigo":2,
-     "velocidade":10
-     }  
+  "configuracao": {
+    "vidaMaxima": 5,
+    "vidaInicial": 3,
+    "velocidadeInicial": 430,
+    "velocidadeMaxima": 820,
+    "segundosAteVelocidadeMaxima": 150
+  },
+  "fases": [
+    {
+      "nome": "Floresta",
+      "pontos": 0,
+      "camadas": [
+        { "imagem": "cenario/floresta1/Sky.png", "ritmo": 0 },
+        { "imagem": "cenario/floresta1/Middle_Decor.png", "ritmo": 0.35 },
+        { "imagem": "cenario/floresta1/Foreground.png", "ritmo": 1 },
+        { "imagem": "cenario/floresta1/Ground.png", "ritmo": 1.25, "frente": true }
+      ]
+    },
+    {
+      "nome": "Bosque",
+      "pontos": 1500,
+      "camadas": [{ "imagem": "cenario/floresta2/floresta2.png", "ritmo": 1 }]
+    },
+    {
+      "nome": "Castelo",
+      "pontos": 4000,
+      "camadas": [{ "imagem": "cenario/cenario3/cenario3.png", "ritmo": 0.3, "chao": 0.8 }]
+    },
+    {
+      "nome": "Vale Azul",
+      "pontos": 7500,
+      "camadas": [{ "imagem": "cenario/cenario4/cenario4.png", "ritmo": 0.3, "chao": 0.83 }]
+    },
+    {
+      "nome": "Nuvens",
+      "pontos": 12000,
+      "camadas": [{ "imagem": "cenario/cenario5/cenario5.png", "ritmo": 0.3, "chao": 0.86 }]
+    },
+    {
+      "nome": "Confeitaria",
+      "pontos": 18000,
+      "camadas": [{ "imagem": "cenario/cenario6/cenario6.png", "ritmo": 0.3, "chao": 0.8 }]
+    }
+  ],
+  "ondas": [
+    { "pontos": 0, "inimigos": [{ "tipo": "gota" }] },
+    { "pontos": 0, "inimigos": [{ "tipo": "troll" }] },
+    { "pontos": 300, "inimigos": [{ "tipo": "voador", "altura": 60 }] },
+    { "pontos": 300, "inimigos": [{ "tipo": "voador", "altura": 215 }] },
+    { "pontos": 800, "inimigos": [{ "tipo": "gota" }, { "tipo": "gota", "distancia": 110 }] },
+    { "pontos": 1500, "inimigos": [{ "tipo": "voador", "altura": 215 }, { "tipo": "gota", "distancia": 300 }] },
+    { "pontos": 2500, "inimigos": [{ "tipo": "gota" }, { "tipo": "gota", "distancia": 100 }, { "tipo": "gota", "distancia": 200 }] },
+    { "pontos": 4000, "inimigos": [{ "tipo": "troll" }, { "tipo": "gota", "distancia": 170 }] }
   ]
 }

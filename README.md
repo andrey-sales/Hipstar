@@ -1,6 +1,8 @@
 # Hipstar
 
-![Hipstar](.github/social-preview.png)
+![Hipstar](assets/thumbnail.png)
+
+[**Jogar no navegador**](https://andrey-sales.github.io/Hipstar/)
 
 Jogo de corrida infinita para o navegador: pule inimigos, colete moedas e atravesse seis cenários enquanto a velocidade aumenta.
 
